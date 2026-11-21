@@ -2,7 +2,7 @@
 
 **Version:** 1.0 (Sprint 06 baseline)  
 **As of:** 21 November 2026  
-**Reference:**  `amos2026ws04-odos-main.zip` 
+**Reference:**  `amos2026ws04-odos-main.zip`   
 **Maintenance:** Living design document; update alongside architectural or contract changes.
 
 > **Implementation boundary:** This document describes the code present in the referenced main-branch, not every feature proposed for ODOS. PDF-to-Legal-JSON processing and visualization are implemented. Rule JSON schema validation and sample rules exist, but LLM rule extraction, a rule-evaluation service, SHACL/IFC integration, and Digital Twin compliance checking are **not integrated into the live application**.
